@@ -14,7 +14,7 @@ An individual CSC 126 final project that trains a one-class object detector (`pi
 
 Download the ZIP from the dataset page and extract it so the dataset directory contains `train/images`, `train/labels`, `valid/images`, `valid/labels`, `test/images`, and `test/labels`. The Python script creates a Colab-friendly `data_colab.yaml` with these split paths and the single class. Do not commit the dataset ZIP, test photos, or trained weights to this repository.
 
-**Dataset selection check:** [State whether this was selected from the class Google Sheet or proposed as a public dataset, and record the required class-sheet entry/instructor confirmation.]
+**Dataset selection:** Selected from the class Google Sheet list; Keane Ambil entered as an individual.
 
 ## Environment
 
@@ -48,7 +48,7 @@ Predictions are saved under `/content/runs/detect/pill_student_inference/`. You 
 
 ## Results and limitations
 
-**Final retrained validation metrics:** Precision [fill in]%; Recall [fill in]%; mAP@50 [fill in]%; mAP@50–95 [fill in]%; inference speed [fill in] ms/image on [device]. Use the final retrained run's results, not a previous run.
+**Validation screenshot metrics:** Precision 98.9%; Recall 94.8%; mAP@50 96.8%; mAP@50–95 78.6%; inference 2.1 ms/image on Tesla T4. These values are transcribed from the 30-epoch run screenshot and should be presented as final only if this is the same checkpoint used for the five-photo inference demonstration. Checkpoint shown in the screenshot: `/content/runs/detect/pill_yolov8n_30ep/weights/best.pt`.
 
 Five new captured photos were reviewed visually: 24 predicted pill detections for 26 visible pills, with two missed objects. This small demonstration is not a formal accuracy estimate. The model only detects a general `pill` object; it does not identify a medicine, dosage, or safety. Results can vary with object angle, lighting, background, color, size, and overlap.
 
